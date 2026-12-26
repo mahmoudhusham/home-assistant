@@ -1,0 +1,109 @@
+{
+  "id": "bosch_serie6_wat28400",
+  "type": "washer",
+  "brand": "Bosch",
+  "model": "Serie 6 WAT28400",
+  "capacity_kg": 8,
+  "max_spin_rpm": 1400,
+  "programs": [
+    {
+      "name": "Cottons",
+      "max_temp_c": 90,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 180,
+      "special": false
+    },
+    {
+      "name": "Eco 40-60",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 215,
+      "special": false
+    },
+    {
+      "name": "Easy Care",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1200,
+      "suitable_for": [
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 105,
+      "special": false
+    },
+    {
+      "name": "Mix",
+      "max_temp_c": 40,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "mixed",
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 70,
+      "special": false
+    },
+    {
+      "name": "Delicates / Silk",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "delicates"
+      ],
+      "duration_min": 45,
+      "special": false
+    },
+    {
+      "name": "Wool / Hand Wash",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "wool",
+        "delicates"
+      ],
+      "duration_min": 40,
+      "special": false
+    },
+    {
+      "name": "Super Quick 15'",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 15,
+      "special": true
+    },
+    {
+      "name": "Shirts / Business",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 60,
+      "special": true
+    },
+    {
+      "name": "Sportswear",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "synthetics"
+      ],
+      "duration_min": 70,
+      "special": true
+    }
+  ]
+}

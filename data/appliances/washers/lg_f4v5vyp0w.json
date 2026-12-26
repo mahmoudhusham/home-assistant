@@ -1,0 +1,98 @@
+{
+  "id": "lg_f4v5vyp0w",
+  "type": "washer",
+  "brand": "LG",
+  "model": "F4V5VYP0W AI DD",
+  "capacity_kg": 9,
+  "max_spin_rpm": 1400,
+  "programs": [
+    {
+      "name": "Cotton",
+      "max_temp_c": 95,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 180,
+      "special": false
+    },
+    {
+      "name": "Eco 40-60",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 220,
+      "special": false
+    },
+    {
+      "name": "Mix",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "mixed",
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 80,
+      "special": false
+    },
+    {
+      "name": "Easy Care",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1000,
+      "suitable_for": [
+        "synthetics"
+      ],
+      "duration_min": 110,
+      "special": false
+    },
+    {
+      "name": "Delicates",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "delicates",
+        "synthetics"
+      ],
+      "duration_min": 60,
+      "special": false
+    },
+    {
+      "name": "Wool",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "wool",
+        "delicates"
+      ],
+      "duration_min": 55,
+      "special": false
+    },
+    {
+      "name": "Quick 14'",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 14,
+      "special": true
+    },
+    {
+      "name": "Allergy Care",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton"
+      ],
+      "duration_min": 140,
+      "special": true
+    }
+  ]
+}

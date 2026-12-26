@@ -1,0 +1,11 @@
+{
+  "unit": "ml",
+  "base_dose": 75,
+  "standard_load_kg": 4.5,
+  "min_dose": 35,
+  "max_dose": 150,
+  "soil_multiplier": {"light": 0.75, "normal": 1.0, "heavy": 1.35},
+  "water_hardness_multiplier": {"soft": 0.8, "medium": 1.0, "hard": 1.25},
+  "care_class_multiplier": {"normal": 1.0, "gentle": 1.0, "hand": 0.7},
+  "label_reminder": "Always check your detergent's label — doses differ between brands and concentrates."
+}

@@ -1,0 +1,110 @@
+{
+  "id": "samsung_ww90t534daw",
+  "type": "washer",
+  "brand": "Samsung",
+  "model": "WW90T534DAW EcoBubble",
+  "capacity_kg": 9,
+  "max_spin_rpm": 1400,
+  "programs": [
+    {
+      "name": "Cotton",
+      "max_temp_c": 95,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 185,
+      "special": false
+    },
+    {
+      "name": "Eco 40-60",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 200,
+      "special": false
+    },
+    {
+      "name": "Synthetics",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1200,
+      "suitable_for": [
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 120,
+      "special": false
+    },
+    {
+      "name": "Mixed Load",
+      "max_temp_c": 40,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "mixed",
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 60,
+      "special": false
+    },
+    {
+      "name": "Delicates",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "delicates",
+        "synthetics"
+      ],
+      "duration_min": 50,
+      "special": false
+    },
+    {
+      "name": "Wool",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "wool",
+        "delicates"
+      ],
+      "duration_min": 50,
+      "special": false
+    },
+    {
+      "name": "Quick Wash 15'",
+      "max_temp_c": 40,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 15,
+      "special": true
+    },
+    {
+      "name": "Bedding",
+      "max_temp_c": 60,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 85,
+      "special": true
+    },
+    {
+      "name": "Hygiene Steam",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton"
+      ],
+      "duration_min": 165,
+      "special": true
+    }
+  ]
+}

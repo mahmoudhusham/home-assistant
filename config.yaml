@@ -1,0 +1,47 @@
+# Appliance Copilot runtime configuration. Environment variables override a few keys (see app/config.py).
+
+llm:
+  host: http://127.0.0.1:11434          # env OLLAMA_HOST
+  model: qwen3.5:4b                     # env OLLAMA_MODEL. Spec default qwen3-vl:4b; qwen3.5:4b is its vision-capable successor
+  fallback_model: qwen3.5:2b
+  timeout_s: 60
+  temperature: 0
+  num_ctx: 4096
+  num_predict: 512                      # max output tokens per call
+  max_image_side: 448                   # images are downscaled before being sent to the VLM (CPU latency)
+  keep_alive: 30m
+
+confidence:
+  laundry:
+    threshold: 0.70
+    top2_margin: 0.15
+  fridge:
+    threshold: 0.70
+    top2_margin: 0.15
+  oven:
+    text_match_threshold: 0.85          # fuzzy dish-name match below this asks the user
+
+vision:
+  care_model: models/care_labels.pt
+  fridge_model: models/fridge.pt
+  min_conf: 0.10                        # raw detections kept before the gate decides
+  group_iou: 0.55                       # boxes of different classes overlapping this much compete for the same object
+  imgsz: 640
+
+laundry:
+  required_categories: [wash, bleach, dry]   # bleach + dry: the shipped model never saw "do not" symbols, so a missing one is asked, not assumed
+  vlm_fill_missing: false               # true = ask the VLM to pre-fill missing categories (slow on CPU)
+  merge_small_groups_below: 3           # a load with fewer items than this may be merged into a compatible one
+  merge_max_temp_gap_c: 20
+  compatible_colors: [[white, light]]   # besides identical colours
+  spin_cap_rpm: {normal: 1400, gentle: 800, hand: 600}
+
+fridge:
+  pantry_staples: [salt, pepper, oil, olive_oil, water, sugar, flour, garlic, vinegar, dried_herbs, spices, baking_powder]
+  candidates_for_llm: 5
+  suggestions: 3
+
+paths:
+  data: data
+  feedback: data/feedback/corrections.jsonl
+  custom_profiles: data/appliances/custom

@@ -1,0 +1,498 @@
+{
+  "dishes": [
+    {
+      "id": "whole_chicken",
+      "name": "Roast whole chicken",
+      "aliases": [
+        "roast chicken",
+        "chicken"
+      ],
+      "food_category": "poultry",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1.5,
+      "unit": "kg",
+      "base_time_min": 75,
+      "time_per_extra_unit_min": 20,
+      "preheat": true,
+      "doneness": "Juices run clear; thickest part of the thigh reads the safe temperature."
+    },
+    {
+      "id": "chicken_pieces",
+      "name": "Chicken thighs / drumsticks",
+      "aliases": [
+        "chicken thighs",
+        "drumsticks",
+        "chicken legs",
+        "chicken wings"
+      ],
+      "food_category": "poultry",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional",
+        "fan_grill"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1.0,
+      "unit": "kg",
+      "base_time_min": 40,
+      "time_per_extra_unit_min": 10,
+      "preheat": true,
+      "doneness": "Skin golden and crisp; probe the thickest piece near the bone."
+    },
+    {
+      "id": "chicken_breast",
+      "name": "Baked chicken breast",
+      "aliases": [
+        "chicken breast",
+        "chicken fillet"
+      ],
+      "food_category": "poultry",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 0.5,
+      "unit": "kg",
+      "base_time_min": 25,
+      "time_per_extra_unit_min": 8,
+      "preheat": true,
+      "doneness": "No pink in the centre; probe reads the safe temperature."
+    },
+    {
+      "id": "roast_beef",
+      "name": "Roast beef (joint)",
+      "aliases": [
+        "beef roast",
+        "roast beef",
+        "beef joint"
+      ],
+      "food_category": "whole_cut",
+      "conventional_temp_c": 190,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1.5,
+      "unit": "kg",
+      "base_time_min": 60,
+      "time_per_extra_unit_min": 20,
+      "preheat": true,
+      "doneness": "Probe the centre; rest under foil before carving."
+    },
+    {
+      "id": "pork_roast",
+      "name": "Roast pork / pork loin",
+      "aliases": [
+        "pork loin",
+        "pork roast"
+      ],
+      "food_category": "whole_cut",
+      "conventional_temp_c": 190,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1.5,
+      "unit": "kg",
+      "base_time_min": 70,
+      "time_per_extra_unit_min": 25,
+      "preheat": true,
+      "doneness": "Probe the centre; rest before slicing."
+    },
+    {
+      "id": "lamb_leg",
+      "name": "Roast leg of lamb",
+      "aliases": [
+        "lamb",
+        "leg of lamb"
+      ],
+      "food_category": "whole_cut",
+      "conventional_temp_c": 190,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 2.0,
+      "unit": "kg",
+      "base_time_min": 80,
+      "time_per_extra_unit_min": 20,
+      "preheat": true,
+      "doneness": "Probe the thickest part away from the bone; rest before carving."
+    },
+    {
+      "id": "meatloaf",
+      "name": "Meatloaf",
+      "aliases": [
+        "meat loaf"
+      ],
+      "food_category": "ground_meat",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1.0,
+      "unit": "kg",
+      "base_time_min": 60,
+      "time_per_extra_unit_min": 15,
+      "preheat": true,
+      "doneness": "Firm to the touch, juices clear; probe the centre."
+    },
+    {
+      "id": "meatballs",
+      "name": "Oven-baked meatballs",
+      "aliases": [
+        "meatballs",
+        "kofta"
+      ],
+      "food_category": "ground_meat",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 0.5,
+      "unit": "kg",
+      "base_time_min": 20,
+      "time_per_extra_unit_min": 5,
+      "preheat": true,
+      "doneness": "Browned outside; probe one in the middle of the tray."
+    },
+    {
+      "id": "salmon_fillet",
+      "name": "Baked salmon fillet",
+      "aliases": [
+        "salmon",
+        "fish fillet",
+        "baked fish"
+      ],
+      "food_category": "fish",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 0.5,
+      "unit": "kg",
+      "base_time_min": 15,
+      "time_per_extra_unit_min": 4,
+      "preheat": true,
+      "doneness": "Flakes easily with a fork and is opaque in the centre."
+    },
+    {
+      "id": "whole_fish",
+      "name": "Whole baked fish",
+      "aliases": [
+        "sea bass",
+        "sea bream",
+        "whole fish"
+      ],
+      "food_category": "fish",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1.0,
+      "unit": "kg",
+      "base_time_min": 25,
+      "time_per_extra_unit_min": 10,
+      "preheat": true,
+      "doneness": "Flesh opaque at the bone and flakes easily."
+    },
+    {
+      "id": "lasagna",
+      "name": "Lasagna",
+      "aliases": [
+        "lasagne"
+      ],
+      "food_category": "leftovers",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1,
+      "unit": "tray",
+      "base_time_min": 45,
+      "time_per_extra_unit_min": 10,
+      "preheat": true,
+      "doneness": "Bubbling edges, golden top; a knife in the centre comes out hot."
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "aliases": [
+        "homemade pizza",
+        "frozen pizza"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 230,
+      "preferred_modes": [
+        "fan_bottom",
+        "conventional",
+        "bottom_only"
+      ],
+      "rack_level": 1,
+      "base_quantity": 1,
+      "unit": "pizza",
+      "base_time_min": 12,
+      "time_per_extra_unit_min": 3,
+      "preheat": true,
+      "doneness": "Base crisp underneath, cheese bubbling and spotted brown."
+    },
+    {
+      "id": "bread_loaf",
+      "name": "Bread loaf",
+      "aliases": [
+        "bread",
+        "loaf"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 220,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1,
+      "unit": "loaf",
+      "base_time_min": 35,
+      "time_per_extra_unit_min": 8,
+      "preheat": true,
+      "doneness": "Deep golden crust; sounds hollow when tapped underneath."
+    },
+    {
+      "id": "cake",
+      "name": "Sponge cake",
+      "aliases": [
+        "cake",
+        "sponge",
+        "birthday cake"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1,
+      "unit": "cake",
+      "base_time_min": 30,
+      "time_per_extra_unit_min": 8,
+      "preheat": true,
+      "doneness": "A skewer in the centre comes out clean; springs back when pressed."
+    },
+    {
+      "id": "cookies",
+      "name": "Cookies",
+      "aliases": [
+        "biscuits",
+        "cookie"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1,
+      "unit": "tray",
+      "base_time_min": 12,
+      "time_per_extra_unit_min": 2,
+      "preheat": true,
+      "doneness": "Edges golden, centre still slightly soft."
+    },
+    {
+      "id": "muffins",
+      "name": "Muffins / cupcakes",
+      "aliases": [
+        "muffin",
+        "cupcakes"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 190,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 12,
+      "unit": "pieces",
+      "base_time_min": 20,
+      "time_per_extra_unit_min": 1,
+      "preheat": true,
+      "doneness": "Risen and golden; a skewer comes out clean."
+    },
+    {
+      "id": "roast_potatoes",
+      "name": "Roast potatoes",
+      "aliases": [
+        "potatoes",
+        "oven fries",
+        "wedges"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 220,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1.0,
+      "unit": "kg",
+      "base_time_min": 45,
+      "time_per_extra_unit_min": 10,
+      "preheat": true,
+      "doneness": "Crisp and golden outside, soft inside when pierced."
+    },
+    {
+      "id": "roast_vegetables",
+      "name": "Roast vegetables",
+      "aliases": [
+        "vegetables",
+        "roasted veggies"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 1.0,
+      "unit": "kg",
+      "base_time_min": 30,
+      "time_per_extra_unit_min": 8,
+      "preheat": true,
+      "doneness": "Tender with caramelised edges."
+    },
+    {
+      "id": "baked_potato",
+      "name": "Jacket / baked potato",
+      "aliases": [
+        "jacket potato",
+        "baked potatoes"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 3,
+      "base_quantity": 2,
+      "unit": "pieces",
+      "base_time_min": 60,
+      "time_per_extra_unit_min": 5,
+      "preheat": true,
+      "doneness": "A skewer slides in easily."
+    },
+    {
+      "id": "quiche",
+      "name": "Quiche",
+      "aliases": [
+        "tart",
+        "savory tart"
+      ],
+      "food_category": "egg_dish",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "bottom_only",
+        "conventional",
+        "fan_bottom"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1,
+      "unit": "quiche",
+      "base_time_min": 35,
+      "time_per_extra_unit_min": 8,
+      "preheat": true,
+      "doneness": "Filling just set with a slight wobble; probe the centre."
+    },
+    {
+      "id": "casserole",
+      "name": "Casserole / gratin",
+      "aliases": [
+        "gratin",
+        "bake",
+        "moussaka"
+      ],
+      "food_category": "leftovers",
+      "conventional_temp_c": 180,
+      "preferred_modes": [
+        "conventional",
+        "fan"
+      ],
+      "rack_level": 2,
+      "base_quantity": 1,
+      "unit": "dish",
+      "base_time_min": 40,
+      "time_per_extra_unit_min": 10,
+      "preheat": true,
+      "doneness": "Bubbling at the edges and golden on top."
+    },
+    {
+      "id": "toast_cheese",
+      "name": "Cheese on toast / melt",
+      "aliases": [
+        "toast",
+        "cheese toast",
+        "garlic bread"
+      ],
+      "food_category": "none",
+      "conventional_temp_c": 220,
+      "preferred_modes": [
+        "grill",
+        "fan_grill"
+      ],
+      "rack_level": 4,
+      "base_quantity": 2,
+      "unit": "slices",
+      "base_time_min": 5,
+      "time_per_extra_unit_min": 1,
+      "preheat": false,
+      "doneness": "Cheese melted and bubbling; watch closely, it burns fast."
+    },
+    {
+      "id": "sausages",
+      "name": "Oven sausages",
+      "aliases": [
+        "sausage",
+        "hot dogs"
+      ],
+      "food_category": "ground_meat",
+      "conventional_temp_c": 200,
+      "preferred_modes": [
+        "fan_grill",
+        "fan",
+        "conventional"
+      ],
+      "rack_level": 3,
+      "base_quantity": 0.5,
+      "unit": "kg",
+      "base_time_min": 22,
+      "time_per_extra_unit_min": 5,
+      "preheat": true,
+      "doneness": "Browned all over; probe the thickest sausage."
+    }
+  ]
+}

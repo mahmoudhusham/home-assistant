@@ -1,0 +1,51 @@
+{
+  "id": "samsung_nv7b4040vbs",
+  "type": "oven",
+  "brand": "Samsung",
+  "model": "NV7B4040VBS Dual Cook",
+  "rack_levels": 5,
+  "rack_note": "Level 1 = bottom",
+  "fan_offset_c": 20,
+  "modes": [
+    {
+      "id": "conventional",
+      "name": "Conventional (top + bottom)",
+      "heating": "top+bottom",
+      "min_temp_c": 50,
+      "max_temp_c": 250,
+      "fan": false
+    },
+    {
+      "id": "grill",
+      "name": "Top heat / Grill",
+      "heating": "top",
+      "min_temp_c": 150,
+      "max_temp_c": 250,
+      "fan": false
+    },
+    {
+      "id": "fan",
+      "name": "Fan (hot air)",
+      "heating": "ring+fan",
+      "min_temp_c": 50,
+      "max_temp_c": 225,
+      "fan": true
+    },
+    {
+      "id": "fan_grill",
+      "name": "Fan grill",
+      "heating": "top+fan",
+      "min_temp_c": 150,
+      "max_temp_c": 225,
+      "fan": true
+    },
+    {
+      "id": "fan_bottom",
+      "name": "Pizza (fan + bottom)",
+      "heating": "bottom+ring+fan",
+      "min_temp_c": 50,
+      "max_temp_c": 225,
+      "fan": true
+    }
+  ]
+}

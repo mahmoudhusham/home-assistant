@@ -1,0 +1,89 @@
+{
+  "id": "generic",
+  "type": "washer",
+  "brand": "Generic",
+  "model": "Any front-loader",
+  "capacity_kg": 7,
+  "max_spin_rpm": 1400,
+  "programs": [
+    {
+      "name": "Cotton",
+      "max_temp_c": 90,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 170,
+      "special": false
+    },
+    {
+      "name": "Eco 40-60",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1400,
+      "suitable_for": [
+        "cotton",
+        "mixed"
+      ],
+      "duration_min": 210,
+      "special": false
+    },
+    {
+      "name": "Synthetics",
+      "max_temp_c": 60,
+      "max_spin_rpm": 1000,
+      "suitable_for": [
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 110,
+      "special": false
+    },
+    {
+      "name": "Mixed",
+      "max_temp_c": 40,
+      "max_spin_rpm": 1200,
+      "suitable_for": [
+        "mixed",
+        "cotton",
+        "synthetics"
+      ],
+      "duration_min": 90,
+      "special": false
+    },
+    {
+      "name": "Delicates",
+      "max_temp_c": 30,
+      "max_spin_rpm": 600,
+      "suitable_for": [
+        "delicates",
+        "synthetics"
+      ],
+      "duration_min": 50,
+      "special": false
+    },
+    {
+      "name": "Wool / Hand wash",
+      "max_temp_c": 30,
+      "max_spin_rpm": 600,
+      "suitable_for": [
+        "wool",
+        "delicates"
+      ],
+      "duration_min": 40,
+      "special": false
+    },
+    {
+      "name": "Quick 30",
+      "max_temp_c": 30,
+      "max_spin_rpm": 800,
+      "suitable_for": [
+        "cotton",
+        "synthetics",
+        "mixed"
+      ],
+      "duration_min": 30,
+      "special": true
+    }
+  ]
+}

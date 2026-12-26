@@ -1,0 +1,340 @@
+{
+  "recipes": [
+    {
+      "id": "omelette",
+      "name": "Cheese & mushroom omelette",
+      "ingredients": [
+        "eggs",
+        "cheese",
+        "mushrooms",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 15,
+      "steps": "Saute mushrooms in butter, pour in beaten eggs, add cheese, fold."
+    },
+    {
+      "id": "spanish_tortilla",
+      "name": "Spanish potato tortilla",
+      "ingredients": [
+        "eggs",
+        "potato",
+        "onion"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 35,
+      "steps": "Slow-fry sliced potato and onion in oil, mix with eggs, cook both sides."
+    },
+    {
+      "id": "chicken_stirfry",
+      "name": "Chicken & vegetable stir-fry",
+      "ingredients": [
+        "chicken_breast",
+        "carrot",
+        "green_beans",
+        "onion"
+      ],
+      "diet": [],
+      "time_min": 25,
+      "steps": "Fry sliced chicken, add vegetables, season and toss until tender."
+    },
+    {
+      "id": "roast_chicken_veg",
+      "name": "Tray-roast chicken with potatoes",
+      "ingredients": [
+        "chicken",
+        "potato",
+        "carrot",
+        "onion"
+      ],
+      "diet": [],
+      "time_min": 60,
+      "steps": "Toss everything in oil and herbs, roast at 200 C until the chicken reaches 74 C inside."
+    },
+    {
+      "id": "beef_burgers",
+      "name": "Homemade burgers",
+      "ingredients": [
+        "ground_beef",
+        "onion",
+        "bread",
+        "cheese",
+        "tomato"
+      ],
+      "diet": [],
+      "time_min": 25,
+      "steps": "Shape seasoned beef with grated onion, cook to 71 C inside, serve in bread with cheese and tomato."
+    },
+    {
+      "id": "bolognese",
+      "name": "Quick bolognese",
+      "ingredients": [
+        "ground_beef",
+        "onion",
+        "carrot",
+        "tomato"
+      ],
+      "diet": [],
+      "time_min": 40,
+      "steps": "Brown beef with onion and carrot, add tomato, simmer 25 min."
+    },
+    {
+      "id": "beef_stew",
+      "name": "Beef & vegetable stew",
+      "ingredients": [
+        "beef",
+        "potato",
+        "carrot",
+        "onion"
+      ],
+      "diet": [],
+      "time_min": 120,
+      "steps": "Brown beef, add vegetables and water, simmer gently until tender."
+    },
+    {
+      "id": "garlic_shrimp",
+      "name": "Garlic butter shrimp",
+      "ingredients": [
+        "shrimp",
+        "butter",
+        "lime"
+      ],
+      "diet": [],
+      "time_min": 15,
+      "steps": "Saute shrimp in garlic butter until opaque, finish with lime juice."
+    },
+    {
+      "id": "shrimp_spinach_cream",
+      "name": "Creamy shrimp & spinach",
+      "ingredients": [
+        "shrimp",
+        "spinach",
+        "heavy_cream",
+        "onion"
+      ],
+      "diet": [],
+      "time_min": 25,
+      "steps": "Cook onion, add shrimp and spinach, stir in cream and reduce."
+    },
+    {
+      "id": "creamy_mushroom_chicken",
+      "name": "Creamy mushroom chicken",
+      "ingredients": [
+        "chicken_breast",
+        "mushrooms",
+        "heavy_cream",
+        "onion"
+      ],
+      "diet": [],
+      "time_min": 30,
+      "steps": "Sear chicken, cook mushrooms and onion, add cream and simmer."
+    },
+    {
+      "id": "ham_cheese_toastie",
+      "name": "Ham & cheese toastie",
+      "ingredients": [
+        "bread",
+        "ham",
+        "cheese",
+        "butter"
+      ],
+      "diet": [],
+      "time_min": 10,
+      "steps": "Butter bread, fill with ham and cheese, toast in a pan."
+    },
+    {
+      "id": "spinach_goat_cheese_salad",
+      "name": "Spinach, goat cheese & strawberry salad",
+      "ingredients": [
+        "spinach",
+        "goat_cheese",
+        "strawberries"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 10,
+      "steps": "Toss spinach and sliced strawberries, crumble goat cheese, dress with oil and vinegar."
+    },
+    {
+      "id": "sweet_potato_mash",
+      "name": "Sweet potato & carrot mash",
+      "ingredients": [
+        "sweet_potato",
+        "carrot",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 30,
+      "steps": "Boil, drain and mash with butter and seasoning."
+    },
+    {
+      "id": "veg_soup",
+      "name": "Vegetable soup",
+      "ingredients": [
+        "potato",
+        "carrot",
+        "onion",
+        "tomato"
+      ],
+      "diet": [
+        "vegetarian",
+        "vegan"
+      ],
+      "time_min": 40,
+      "steps": "Sweat onion, add chopped vegetables and water, simmer and blend."
+    },
+    {
+      "id": "corn_fritters",
+      "name": "Corn fritters",
+      "ingredients": [
+        "corn",
+        "eggs",
+        "flour",
+        "cheese"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 25,
+      "steps": "Mix corn, egg, flour and cheese, fry spoonfuls until golden."
+    },
+    {
+      "id": "banana_pancakes",
+      "name": "Banana pancakes",
+      "ingredients": [
+        "banana",
+        "eggs",
+        "flour",
+        "milk"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 20,
+      "steps": "Whisk mashed banana with eggs, flour and milk, fry small pancakes."
+    },
+    {
+      "id": "berry_smoothie",
+      "name": "Berry smoothie",
+      "ingredients": [
+        "blueberries",
+        "strawberries",
+        "banana",
+        "milk"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 5,
+      "steps": "Blend everything until smooth."
+    },
+    {
+      "id": "chocolate_mug_cake",
+      "name": "Chocolate mug cake",
+      "ingredients": [
+        "chocolate",
+        "flour",
+        "eggs",
+        "milk",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 5,
+      "steps": "Mix in a mug, microwave about 90 seconds."
+    },
+    {
+      "id": "apple_crumble",
+      "name": "Apple crumble",
+      "ingredients": [
+        "apple",
+        "flour",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 45,
+      "steps": "Slice apples into a dish, rub flour, butter and sugar into a crumble, bake at 180 C."
+    },
+    {
+      "id": "green_bean_tomato",
+      "name": "Green beans in tomato",
+      "ingredients": [
+        "green_beans",
+        "tomato",
+        "onion"
+      ],
+      "diet": [
+        "vegetarian",
+        "vegan"
+      ],
+      "time_min": 25,
+      "steps": "Soften onion in oil, add tomato and beans, simmer until tender."
+    },
+    {
+      "id": "mushroom_spinach_saute",
+      "name": "Garlic mushrooms & spinach",
+      "ingredients": [
+        "mushrooms",
+        "spinach"
+      ],
+      "diet": [
+        "vegetarian",
+        "vegan"
+      ],
+      "time_min": 10,
+      "steps": "Saute mushrooms with garlic in oil, wilt in spinach."
+    },
+    {
+      "id": "baked_potato_cheese",
+      "name": "Baked potatoes with cheese",
+      "ingredients": [
+        "potato",
+        "cheese",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 65,
+      "steps": "Bake potatoes at 200 C, split and fill with butter and cheese."
+    },
+    {
+      "id": "chicken_lime_salad",
+      "name": "Lime chicken salad",
+      "ingredients": [
+        "chicken_breast",
+        "spinach",
+        "tomato",
+        "lime"
+      ],
+      "diet": [],
+      "time_min": 20,
+      "steps": "Cook chicken to 74 C, slice over spinach and tomato, dress with lime and oil."
+    },
+    {
+      "id": "french_toast",
+      "name": "French toast",
+      "ingredients": [
+        "bread",
+        "eggs",
+        "milk",
+        "butter"
+      ],
+      "diet": [
+        "vegetarian"
+      ],
+      "time_min": 15,
+      "steps": "Dip bread in egg and milk, fry in butter."
+    }
+  ]
+}

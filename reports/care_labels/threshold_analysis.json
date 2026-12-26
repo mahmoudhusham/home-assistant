@@ -1,0 +1,101 @@
+{
+  "split": "val",
+  "predictions": 283,
+  "correct": 163,
+  "wrong": 120,
+  "ground_truth": 262,
+  "missed_ground_truth": 99,
+  "top2_margin": 0.15,
+  "chosen": {
+    "threshold": 0.7,
+    "catch_rate_wrong": 0.7667,
+    "needless_ask_rate_correct": 0.2883,
+    "questions_per_100_predictions": 49.1
+  },
+  "sweep": [
+    {
+      "threshold": 0.3,
+      "catch_rate_wrong": 0.375,
+      "needless_ask_rate_correct": 0.092,
+      "questions_per_100_predictions": 21.2
+    },
+    {
+      "threshold": 0.35,
+      "catch_rate_wrong": 0.4083,
+      "needless_ask_rate_correct": 0.1043,
+      "questions_per_100_predictions": 23.3
+    },
+    {
+      "threshold": 0.4,
+      "catch_rate_wrong": 0.4417,
+      "needless_ask_rate_correct": 0.1227,
+      "questions_per_100_predictions": 25.8
+    },
+    {
+      "threshold": 0.45,
+      "catch_rate_wrong": 0.4833,
+      "needless_ask_rate_correct": 0.1227,
+      "questions_per_100_predictions": 27.6
+    },
+    {
+      "threshold": 0.5,
+      "catch_rate_wrong": 0.5333,
+      "needless_ask_rate_correct": 0.1411,
+      "questions_per_100_predictions": 30.7
+    },
+    {
+      "threshold": 0.55,
+      "catch_rate_wrong": 0.575,
+      "needless_ask_rate_correct": 0.1718,
+      "questions_per_100_predictions": 34.3
+    },
+    {
+      "threshold": 0.6,
+      "catch_rate_wrong": 0.6417,
+      "needless_ask_rate_correct": 0.227,
+      "questions_per_100_predictions": 40.3
+    },
+    {
+      "threshold": 0.65,
+      "catch_rate_wrong": 0.725,
+      "needless_ask_rate_correct": 0.2515,
+      "questions_per_100_predictions": 45.2
+    },
+    {
+      "threshold": 0.7,
+      "catch_rate_wrong": 0.7667,
+      "needless_ask_rate_correct": 0.2883,
+      "questions_per_100_predictions": 49.1
+    },
+    {
+      "threshold": 0.75,
+      "catch_rate_wrong": 0.8333,
+      "needless_ask_rate_correct": 0.3374,
+      "questions_per_100_predictions": 54.8
+    },
+    {
+      "threshold": 0.8,
+      "catch_rate_wrong": 0.8917,
+      "needless_ask_rate_correct": 0.4233,
+      "questions_per_100_predictions": 62.2
+    },
+    {
+      "threshold": 0.85,
+      "catch_rate_wrong": 0.9,
+      "needless_ask_rate_correct": 0.5092,
+      "questions_per_100_predictions": 67.5
+    },
+    {
+      "threshold": 0.9,
+      "catch_rate_wrong": 0.9417,
+      "needless_ask_rate_correct": 0.638,
+      "questions_per_100_predictions": 76.7
+    },
+    {
+      "threshold": 0.95,
+      "catch_rate_wrong": 0.9917,
+      "needless_ask_rate_correct": 0.8773,
+      "questions_per_100_predictions": 92.6
+    }
+  ]
+}

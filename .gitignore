@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+models/*.pt
+mlruns/
+runs/
+data/feedback/*.jsonl
+data/appliances/custom/
+*_export.zip

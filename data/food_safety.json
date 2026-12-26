@@ -1,0 +1,12 @@
+{
+  "source": "USDA FSIS safe minimum internal temperature chart",
+  "categories": {
+    "poultry": {"min_internal_c": 74, "rest_min": 0, "label": "Poultry (whole, pieces, ground)"},
+    "ground_meat": {"min_internal_c": 71, "rest_min": 0, "label": "Ground beef, pork, lamb"},
+    "whole_cut": {"min_internal_c": 63, "rest_min": 3, "label": "Whole cuts of beef, pork, lamb, veal"},
+    "fish": {"min_internal_c": 63, "rest_min": 0, "label": "Fish and shellfish"},
+    "egg_dish": {"min_internal_c": 71, "rest_min": 0, "label": "Egg dishes"},
+    "leftovers": {"min_internal_c": 74, "rest_min": 0, "label": "Leftovers and casseroles"}
+  },
+  "requires_probe": ["poultry", "ground_meat", "whole_cut", "fish"]
+}
